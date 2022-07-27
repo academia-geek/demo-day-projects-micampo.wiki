@@ -1,1 +1,1 @@
-Welcome to the demo-day-projects-micampo wiki!
+[![MiCampo](https://res.cloudinary.com/villalbad10/image/upload/v1657638689/micampo/IMG_1657638185108_1_o8gzy3.png "MiCampo")](https://res.cloudinary.com/villalbad10/image/upload/v1657638689/micampo/IMG_1657638185108_1_o8gzy3.png "MiCampo")
