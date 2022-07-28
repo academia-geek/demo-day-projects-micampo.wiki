@@ -20,7 +20,7 @@ Prototipo en el que se plantearon las primeras vistas y la funcionalidad que ten
 
 [Prototipo de media fidelidad](https://marvelapp.com/prototype/17i521ge)
 
-Prototipo de alta fidelidad 🔆 
+### Prototipo de alta fidelidad 🔆 
 Es el prototipo en el que se plantea la totalidad de las vistas y las funcionalidades a desarrollar, incluye estilos e imágenes de guía.
 [Prototipo de alta fidelidad](https://www.figma.com/file/LpU9u0N6Bz5CE1BOqlklKE/MiCampo-App?node-id=1025%3A651)
 
